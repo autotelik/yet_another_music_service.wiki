@@ -1,3 +1,3 @@
 Yet Another Music Service
 
-[Issues]
+[[Issues]]
